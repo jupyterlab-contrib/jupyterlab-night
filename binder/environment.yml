@@ -12,8 +12,9 @@ channels:
 dependencies:
   # runtime dependencies
   - python >=3.12,<3.13
-  - jupyterlab >=4,<5
+  - jupyterlab >=4.6.0,<5
   # labextension build dependencies
+  - jupyter-builder >=1.2.0,<2
   - nodejs >=22,<24
   - pip
   - wheel
