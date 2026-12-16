@@ -6,7 +6,7 @@ JupyterLab dark theme inspired by the Github dark theme
 
 ## Requirements
 
-- JupyterLab >= 3.0
+- JupyterLab >= 4.0.0
 
 ## Install
 
@@ -23,6 +23,10 @@ pip install jupyterlab-night
 ```
 
 ![jupyterlab-night](jupyterlab-night.png)
+
+## Contributing
+
+If you would like to contribute to this extension, please refer to the [Contributing Guide](CONTRIBUTING.md).
 
 ## Acknowledgements
 

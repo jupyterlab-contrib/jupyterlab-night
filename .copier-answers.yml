@@ -1,8 +1,10 @@
 # Changes here will be overwritten by Copier; NEVER EDIT MANUALLY
-_commit: v4.3.6
+_commit: v4.7.0
 _src_path: https://github.com/jupyterlab/extension-template
+advanced: false
 author_email: martin.renou@gmail.com
 author_name: Martin Renou
+has_ai_rules: false
 has_binder: true
 has_settings: false
 kind: theme
